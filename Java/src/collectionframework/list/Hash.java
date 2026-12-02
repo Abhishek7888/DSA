@@ -1,4 +1,4 @@
-package collectionframework.list;
+package src.collectionframework.list;
 
 public class Hash {
 
